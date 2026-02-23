@@ -1,0 +1,14 @@
+الدروس من 11 الي 14 التكليف3
+<!-- Go To External Link -->
+    <a href="https://google.com">Google</a>
+<!--Open link in a new tab--> 
+    <a href="https://google.com" target="_blank">google</a>
+<!--Link to a section within the same page-->
+    <a href="#section1"> Section 1</a>
+    <h2 id="section1">Section 1</h2>
+<!--Send an email-->
+    <a href="mailto:example@email.com">my mail</a>
+ <!-- Make a phone call-->
+    <a href="tel:">Call</a>
+<!--Download a file-->
+    <a href="file.pdf" download>Download File</a>

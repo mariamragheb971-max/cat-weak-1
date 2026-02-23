@@ -1,0 +1,19 @@
+ الدرس من 1 الي 5 التكليف 1و3و4
+=>Assignment1
+    HTML = hyper text markup language
+=>Assignment3
+    Question 01 =>  No
+    Question 02 => Yes 
+    Question 03 =>  No
+    Question 04 =>  No
+=>Assignment4
+    1)  <meta name="description" content=" "<--تستخدم لوضع وصف للموقع يظهر تحت اسم الموقع--!>
+   2)<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <-- لجعل الصفحه توافق العرض مع الاجهزه المختلفه--!>
+    3)<meta name="author"content="">
+       <-- كنابه معلومات عن مؤلف الموقع--!>
+    4)<meta charset="UTF-8">
+      <-- لتحديد نوع ترميز الاحرف--!>
+
+
+

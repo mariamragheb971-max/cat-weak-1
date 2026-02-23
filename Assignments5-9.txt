@@ -1,0 +1,23 @@
+الدروس من 6 الي 10 التكليف 1و2و3و4و5
+=>Assignment1
+   1 <!Doctype html>
+   2 <quirks mode>
+   3 لا
+   4 لا
+   5 <headings>
+=>Assignment2
+  لا ليس هناك اي اختلاف لان القيمه كلمه واحده
+=>Assignment3
+    attribute  hidden لا ليس هناك اي اختلاف لام غي سطر الكود الاول لم يضع علامات تنصيص وبذلك اصبحت 
+=>Assignment4
+    نعم ستظهر بنفس الشكل بسبب تجاهل المسافات
+=>Assignment5
+    title (global)
+    href (not)
+    src (not)
+     hidden (global)
+    charset (not)
+    class (global)
+    id (global)
+    type (not)
+
